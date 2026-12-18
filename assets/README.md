@@ -1,0 +1,1 @@
+Imagens dos depoimentos e carrosséis ficam nesta pasta. Use nomes descritivos e atualize os caminhos no index.html.
